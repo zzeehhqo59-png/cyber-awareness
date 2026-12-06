@@ -1,1 +1,1 @@
-window.QUIZ_CONFIG={url:"",key:""};
+window.QUIZ_CONFIG={url:"https://cojtuynoyotvmfrawvam.supabase.co",key:"sb_publishable_XaxsKpxhkKYIJw2DlhNTpA_26ZflAek"};
